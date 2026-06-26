@@ -1,0 +1,4 @@
+Index:4	Word:Emertxe	File Count:1	File Name:f3.txt	Word Count:1
+Index:7	Word:hi	File Count:1	File Name:f1.txt	Word Count:1
+Index:7	Word:hello	File Count:2	File Name:f1.txt	Word Count:1
+File Name:f3.txt	Word Count:1
